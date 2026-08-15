@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script> <!--DEFER SERVER PARA AGUARDA O CARREGAMENTO DO HTML PRA ELE EXECUTAR O SCRIPT-->
+    <link rel="shortcut icon" href="assets/logo (3).svg" type="image/x-icon">
+    <title>Calculadora</title>
+</head>
+<body>
+    <main>
+        <form>  
+            <input type="text" name="display" id="display" autocomplete="off" autofocus>
+            <button type="button" class="ac" onclick="ac()">AC</button>
+            <button type="button" onclick="ce()">CE</button>
+            <button type="button" onclick="tecla('/')">&divide;</button> <!--BOTAO DE DIVISAO-->
+            <button type="button" onclick="tecla(7)">7</button>
+            <button type="button" onclick="tecla(8)">8</button>
+            <button type="button" onclick="tecla(9)">9</button>
+            <button type="button" onclick="tecla('*')">&times;</button> <!--BOTAO DE MULTIPLICACAO-->
+            <button type="button" onclick="tecla(4)">4</button>
+            <button type="button" onclick="tecla(5)">5</button>
+            <button type="button" onclick="tecla(6)">6</button>
+            <button type="button" onclick="tecla('-')">&minus;</button> <!--BOTAO DE MENOS-->
+            <button type="button" onclick="tecla(1)">1</button>
+            <button type="button" onclick="tecla(2)">2</button>
+            <button type="button" onclick="tecla(3)">3</button>
+            <button type="button" onclick="tecla('+')">&plus;</button> <!--BOTAO DE MAIS-->
+            <button type="button" onclick="tecla(0)">0</button>
+            <button type="button" onclick="tecla('.')">,</button>
+            <button type="button" class="eq" onclick="resultado()">&equals;</button> <!--BOTAO DE IGUAL--> <!--"ON-CLICK, É O BOTAO PRA CLICAR"-->
+        </form>
+    </main>
+</body>
+</html>

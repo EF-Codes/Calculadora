@@ -1,0 +1,71 @@
+/*usado para remover espaçamentos padrões e padronizar o cálculo de tamanho dos elementos na página.*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face{ /*Fonte personalizada pro projeto*/
+    font-family: 'Segmentada'; /*Posso dar o nome pra qualquer fonte do font-face*/
+    src: url('../fonts/sevenseg.woff2') format('woff2'), /*Se WOFF2 nao poder ser renderizado, eu uso WOFF, se nao for renderizado eu uso OTF*/
+        url('../fonts/sevenseg.ttf') format('ttf');
+}
+body{
+    width: 100%; /*largura*/
+    height: 100dvh; /*altura do site no pc e no celular*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(rgb(255, 166, 0), #000000);
+    }
+main{
+    background-color: #cecece;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    border: solid 3px orange;
+    form{
+        display: grid; /*deixa os elementos um de baixo do outro*/
+        gap: 1rem; /*gap: espaçamento dos botoes*/
+        grid-template-columns: repeat(4,4rem);/*quantas colunas vou utilizar*/
+        grid-template-rows: repeat(6, 4rem);
+            
+            input{ /* é o principal elemento utilizado para criar campos interativos em formulários.*/
+            border: none; /*serve para remover completamente qualquer borda ou contorno padrão de um elemento*/
+            border-radius: 0.5rem; /*borda arredondada*/
+            height: 4rem; /*tamanho da altura de um elemento na tela*/
+            grid-column: span 4; /*indica quantas colunas um elemento específico deve ocupar ou "abranger"*/
+            background-color: orange; /*cor de fundo*/
+            box-shadow: 2px 2px 2px #00000080 inset; /*impressao do visor da calculadora esta afundado*/
+            padding: 0.3rem; /*separa o local da escrita um pouco*/
+            text-align: right; /*mover o lado do texto pro lado direito, se for left vai ser pro esquerdo*/
+            font-size: 3rem; /*tamanho da fonte dentro do resultado da calculadora*/
+            color: black;
+            font-family: 'Segmentada', sans-serif;
+            &:focus{
+                outline: none;
+            }
+                }
+        button{
+                border: none; /*tirar a borda do elemento*/
+                background-color: white; /*cor de fundo do elemento*/
+                border-radius: 0.5rem; /*arredondar a borda ou cantos*/
+                font-size: 1.3rem; /*tamanho da fonte dos numeros*/
+                box-shadow: 5px 2px 3px #00000080; /*sombra do fundo dos botoes*/
+                
+                &:active{ /*hover: passar o mouse por cima da um efeito, active: só quando eu clicar no botao ele interage*/
+                    box-shadow: 5px 2px 3px #00000080 inset; /*inset tecla afundada*/
+                    padding: 2px 0 0 2px; /*faz o numero mexer junto, quando passa o mouse em cima do numero*/
+                    cursor: pointer; /*cursor do mouse quando passa em cima*/
+                        }
+             }
+          .ac{ /*botao do AC*/
+            border: solid 1px black; /*borda em volta do botao*/
+            background-color: orange; /*cor de fundo do AC*/
+            grid-column: span 2; /*largura do AC*/
+              }
+          .eq{
+            border: solid 1px black; /*borda em volta do botao*/
+            background-color: orange; /*cor de fundo do =*/
+            grid-column: span 2; /*largura do =*/
+            }
+     }
+}
